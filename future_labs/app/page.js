@@ -6,6 +6,7 @@ import PartnershipSection from "./components/Partnerships";
 import GallerySection from "./components/Our-Journey";
 import HiringPartnersSection from "./components/HiringPartners";
 import TeamSection from "./components/TeamSection";
+import ContactSection from "./components/ContactUs";
 
 export default function Home() {
   return (
@@ -54,6 +55,7 @@ export default function Home() {
       <GallerySection />
       <HiringPartnersSection />
       <TeamSection />
+      <ContactSection />
     </>
   );
 }
