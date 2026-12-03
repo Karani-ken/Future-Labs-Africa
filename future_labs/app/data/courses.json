@@ -1,0 +1,119 @@
+[
+  {
+    "number": "01",
+    "title": "LLM Engineering",
+    "description": "Build, fine-tune and deploy Large Language Models.",
+    "topics": [
+      "Data Analytics & Visualization",
+      "Frontier & Open Source Models",
+      "QLoRA Fine-Tuning",
+      "RAG Systems & Deployment",
+      "Neural Networks Deep Dive"
+    ],
+    "href": "/programs/llm-engineering"
+  },
+  {
+    "number": "02",
+    "title": "Agentic AI",
+    "description": "Build agents that reason, plan and execute complex tasks.",
+    "topics": [
+      "Agent Architectures & Design",
+      "Tool Integration & Function Calling",
+      "Multi-Agent Systems",
+      "Memory & State Management",
+      "Production AI Agents"
+    ],
+    "href": "/programs/agentic-ai"
+  },
+  {
+    "number": "03",
+    "title": "Full-Stack Development",
+    "description": "Ship modern web applications from front-end to back-end.",
+    "topics": [
+      "React, Angular & Modern Frameworks",
+      "Node.js, C#, PHP Backend",
+      "Database Design & Management",
+      "API Development & Integration",
+      "Real-World Project Development"
+    ],
+    "href": "/programs/full-stack-development"
+  },
+  {
+    "number": "04",
+    "title": "Full-Stack C#",
+    "description": "Enterprise-grade .NET applications and C# development.",
+    "topics": [
+      "C# & .NET Core Mastery",
+      "ASP.NET MVC & Web API",
+      "Entity Framework & LINQ",
+      "Blazor & Modern UI",
+      "Azure Cloud Integration"
+    ],
+    "href": "/programs/full-stack-c-sharp"
+  },
+  {
+    "number": "05",
+    "title": "Data Analytics",
+    "description": "Turn raw data into insight, dashboards and decisions.",
+    "topics": [
+      "Python for Data Analysis",
+      "Pandas & NumPy",
+      "Data Cleaning & Preprocessing",
+      "SQL & Database Querying",
+      "Visualization & Interactive Dashboards"
+    ],
+    "href": "/programs/data-analytics"
+  },
+  {
+    "number": "06",
+    "title": "DevOps & Cloud",
+    "description": "Cloud infrastructure, automation and deployment pipelines.",
+    "topics": [
+      "AWS & Azure Cloud Platforms",
+      "Docker & Kubernetes",
+      "CI/CD Pipeline Automation",
+      "Infrastructure as Code",
+      "Monitoring & Security"
+    ],
+    "href": "/programs/devops-cloud"
+  },
+  {
+    "number": "07",
+    "title": "QA & Quality Engineering",
+    "description": "Software quality through comprehensive testing methods.",
+    "topics": [
+      "Manual & Automated Testing",
+      "Selenium, Cypress & Test Frameworks",
+      "API & Performance Testing",
+      "CI/CD Integration",
+      "Test Strategy & Quality Metrics"
+    ],
+    "href": "/programs/qa-quality-engineering"
+  },
+  {
+    "number": "08",
+    "title": "Customer Service",
+    "description": "Deliver excellent customer experiences through clear communication and effective support.",
+    "topics": [
+      "Customer Care Fundamentals",
+      "Communication & Active Listening",
+      "Handling Complaints & Difficult Situations",
+      "Customer Relationship Management",
+      "Professionalism & Service Excellence"
+    ],
+    "href": "/programs/customer-service"
+  },
+  {
+    "number": "09",
+    "title": "Digital Marketing",
+    "description": "Plan and deliver digital campaigns that grow audiences and businesses.",
+    "topics": [
+      "Digital Marketing Strategy",
+      "Social Media Marketing",
+      "Search Engine Optimization",
+      "Content Creation & Marketing",
+      "Analytics, Advertising & Campaign Optimization"
+    ],
+    "href": "/programs/digital-marketing"
+  }
+]
