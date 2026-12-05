@@ -70,7 +70,7 @@ export default function Footer() {
                                 <path d="M5.2 3.5a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM3.6 9h3.2v11H3.6V9Zm5.2 0h3.1v1.5h.1c.4-.8 1.5-1.8 3.1-1.8 3.3 0 3.9 2.2 3.9 5V20h-3.2v-5.6c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V20H8.8V9Z" />
                             </svg>
                         </a>
-                        <a href="#" aria-label="X profile link placeholder" title="Add X profile URL" className="cursor-pointer rounded-full border border-leaf/40 bg-slate p-2 text-leaf transition-colors hover:bg-green hover:text-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green">
+                        <a href="https://x.com/FutureLabs07" target="_blank" rel="noopener noreferrer" aria-label="X" className="cursor-pointer rounded-full border border-leaf/40 bg-slate p-2 text-leaf transition-colors hover:bg-green hover:text-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green">
                             <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor">
                                 <path d="M18.9 3H22l-6.8 7.8L23.2 21h-6.3L12 14.8 6.6 21H3.5l7.3-8.4L3 3h6.4l4.4 5.8L18.9 3Zm-1.1 16h1.7L8.4 4.9H6.6L17.8 19Z" />
                             </svg>
