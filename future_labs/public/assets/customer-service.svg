@@ -1,0 +1,124 @@
+<svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Customer Service illustration">
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9a8cff"/>
+      <stop offset="1" stop-color="#5b46d9"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb066"/>
+      <stop offset="1" stop-color="#ff6b35"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8ff0d3"/>
+      <stop offset="1" stop-color="#2fb996"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#3b2aa8" flood-opacity="0.22"/>
+    </filter>
+    <path id="spark" d="M0,-14 Q0,0 14,0 Q0,0 0,14 Q0,0 -14,0 Q0,0 0,-14 Z"/>
+    <path id="star" d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.7 5.8 21l1.2-6.8-5-4.9 6.9-1z"/>
+  </defs>
+
+  <!-- ground shadow -->
+  <ellipse cx="240" cy="334" rx="170" ry="12" fill="#5b46d9" opacity="0.16"/>
+
+  <!-- neck -->
+  <rect x="224" y="192" width="32" height="40" rx="12" fill="#8f5430"/>
+
+  <!-- body (jacket) -->
+  <g filter="url(#soft)">
+    <path d="M146 304 C 146 250, 188 226, 240 226 C 292 226, 334 250, 334 304 Z" fill="url(#purple)"/>
+  </g>
+  <polygon points="214,228 240,266 266,228 252,224 240,240 228,224" fill="#ffffff"/>
+  <rect x="284" y="262" width="22" height="22" rx="6" fill="url(#orange)"/>
+  <rect x="289" y="268" width="12" height="3" rx="1.5" fill="#ffffff"/>
+  <rect x="289" y="274" width="8" height="3" rx="1.5" fill="#ffffff" opacity="0.8"/>
+
+  <!-- desk -->
+  <g filter="url(#soft)">
+    <rect x="104" y="298" width="272" height="28" rx="14" fill="#ffffff"/>
+  </g>
+  <rect x="150" y="308" width="60" height="8" rx="4" fill="#ece9ff"/>
+  <circle cx="330" cy="312" r="6" fill="url(#mint)"/>
+
+  <!-- ears -->
+  <circle cx="190" cy="156" r="11" fill="#a8693f"/>
+  <circle cx="290" cy="156" r="11" fill="#a8693f"/>
+
+  <!-- head -->
+  <circle cx="240" cy="152" r="52" fill="#b87445"/>
+
+  <!-- hair -->
+  <g fill="#23194d">
+    <circle cx="240" cy="100" r="25"/>
+    <circle cx="213" cy="108" r="20"/>
+    <circle cx="267" cy="108" r="20"/>
+    <circle cx="196" cy="124" r="12"/>
+    <circle cx="284" cy="124" r="12"/>
+    <circle cx="224" cy="96" r="18"/>
+    <circle cx="256" cy="96" r="18"/>
+  </g>
+
+  <!-- face -->
+  <g stroke-linecap="round">
+    <line x1="212" y1="138" x2="228" y2="136" stroke="#23194d" stroke-width="3.5"/>
+    <line x1="252" y1="136" x2="268" y2="138" stroke="#23194d" stroke-width="3.5"/>
+  </g>
+  <ellipse cx="222" cy="152" rx="4.5" ry="5.5" fill="#2a1a14"/>
+  <ellipse cx="258" cy="152" rx="4.5" ry="5.5" fill="#2a1a14"/>
+  <circle cx="208" cy="170" r="8" fill="#ff8a6b" opacity="0.35"/>
+  <circle cx="272" cy="170" r="8" fill="#ff8a6b" opacity="0.35"/>
+  <path d="M222 172 Q240 192 258 172 Q240 180 222 172 Z" fill="#ffffff" stroke="#5a2b1a" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- headset -->
+  <path d="M188 150 C 186 96, 294 96, 292 150" fill="none" stroke="#ff6b35" stroke-width="9" stroke-linecap="round"/>
+  <rect x="176" y="136" width="22" height="42" rx="11" fill="url(#orange)"/>
+  <rect x="282" y="136" width="22" height="42" rx="11" fill="url(#orange)"/>
+  <rect x="182" y="146" width="10" height="22" rx="5" fill="#ffffff" opacity="0.35"/>
+  <path d="M187 176 C 187 204, 206 214, 226 208" fill="none" stroke="#ff6b35" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="230" cy="207" r="8" fill="#5b46d9"/>
+
+  <!-- chat bubble (customer) -->
+  <g filter="url(#soft)">
+    <path d="M36 62 h92 a20 20 0 0 1 20 20 v20 a20 20 0 0 1 -20 20 h-52 l-22 18 v-18 h-18 a20 20 0 0 1 -20 -20 v-20 a20 20 0 0 1 20 -20 z" fill="#ffffff"/>
+  </g>
+  <circle cx="70" cy="92" r="6" fill="#ff6b35"/>
+  <circle cx="90" cy="92" r="6" fill="#9a8cff"/>
+  <circle cx="110" cy="92" r="6" fill="#2fb996"/>
+
+  <!-- chat bubble (reply) -->
+  <g filter="url(#soft)">
+    <path d="M344 98 h74 a20 20 0 0 1 20 20 v20 a20 20 0 0 1 -20 20 h-2 v18 l-22 -18 h-50 a20 20 0 0 1 -20 -20 v-20 a20 20 0 0 1 20 -20 z" fill="url(#mint)"/>
+  </g>
+  <rect x="352" y="116" width="62" height="8" rx="4" fill="#ffffff"/>
+  <rect x="352" y="132" width="40" height="8" rx="4" fill="#ffffff" opacity="0.75"/>
+
+  <!-- rating pill -->
+  <g filter="url(#soft)">
+    <rect x="30" y="206" width="112" height="40" rx="20" fill="#ffffff"/>
+  </g>
+  <g fill="#ffc83d">
+    <use href="#star" transform="translate(44 216) scale(0.8)"/>
+    <use href="#star" transform="translate(62 216) scale(0.8)"/>
+    <use href="#star" transform="translate(80 216) scale(0.8)"/>
+    <use href="#star" transform="translate(98 216) scale(0.8)"/>
+    <use href="#star" transform="translate(116 216) scale(0.8)"/>
+  </g>
+
+  <!-- phone badge -->
+  <g filter="url(#soft)">
+    <circle cx="404" cy="236" r="32" fill="url(#purple)"/>
+  </g>
+  <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"
+        transform="translate(388 220) scale(1.35)" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- heart -->
+  <path d="M60 296 c-10 -8 -18 -14 -18 -22 a9 9 0 0 1 18 -3 a9 9 0 0 1 18 3 c0 8 -8 14 -18 22z" fill="#ff6b35" opacity="0.9"/>
+
+  <!-- sparkles -->
+  <use href="#spark" transform="translate(180 50) scale(0.9)" fill="#ffc83d"/>
+  <use href="#spark" transform="translate(452 40) scale(0.6)" fill="#ff6b35"/>
+  <use href="#spark" transform="translate(450 310) scale(0.6)" fill="#9a8cff"/>
+  <circle cx="320" cy="50" r="6" fill="#9a8cff" opacity="0.6"/>
+  <circle cx="24" cy="170" r="6" fill="#2fb996" opacity="0.7"/>
+</svg>

@@ -10,7 +10,8 @@
       "RAG Systems & Deployment",
       "Neural Networks Deep Dive"
     ],
-    "href": "/programs/llm-engineering"
+    "href": "/programs/llm-engineering",
+    "image": "/assets/llm-engineering.svg"
   },
   {
     "number": "02",
@@ -23,7 +24,8 @@
       "Memory & State Management",
       "Production AI Agents"
     ],
-    "href": "/programs/agentic-ai"
+    "href": "/programs/agentic-ai",
+    "image":"/assets/agentic-ai.svg"
   },
   {
     "number": "03",
@@ -36,7 +38,8 @@
       "API Development & Integration",
       "Real-World Project Development"
     ],
-    "href": "/programs/full-stack-development"
+    "href": "/programs/full-stack-development",
+    "image": "/assets/fullstack-development.svg"
   },
   {
     "number": "04",
@@ -49,7 +52,8 @@
       "Blazor & Modern UI",
       "Azure Cloud Integration"
     ],
-    "href": "/programs/full-stack-c-sharp"
+    "href": "/programs/full-stack-c-sharp",
+    "image":"/assets/csharp-dotnet-development.svg"
   },
   {
     "number": "05",
@@ -62,7 +66,8 @@
       "SQL & Database Querying",
       "Visualization & Interactive Dashboards"
     ],
-    "href": "/programs/data-analytics"
+    "href": "/programs/data-analytics",
+    "image":"/assets/data-analytics.svg"
   },
   {
     "number": "06",
@@ -75,7 +80,8 @@
       "Infrastructure as Code",
       "Monitoring & Security"
     ],
-    "href": "/programs/devops-cloud"
+    "href": "/programs/devops-cloud",
+    "image":"/assets/devops-cloud.svg"
   },
   {
     "number": "07",
@@ -88,7 +94,8 @@
       "CI/CD Integration",
       "Test Strategy & Quality Metrics"
     ],
-    "href": "/programs/qa-quality-engineering"
+    "href": "/programs/qa-quality-engineering",
+    "image":"/assets/qa-quality-engineering.svg"
   },
   {
     "number": "08",
@@ -101,7 +108,8 @@
       "Customer Relationship Management",
       "Professionalism & Service Excellence"
     ],
-    "href": "/programs/customer-service"
+    "href": "/programs/customer-service",
+    "image":"/assets/customer-service.svg"
   },
   {
     "number": "09",
@@ -114,6 +122,7 @@
       "Content Creation & Marketing",
       "Analytics, Advertising & Campaign Optimization"
     ],
-    "href": "/programs/digital-marketing"
+    "href": "/programs/digital-marketing",
+    "image":"/assets/digital-marketing.svg"
   }
 ]

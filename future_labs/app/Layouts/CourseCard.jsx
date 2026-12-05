@@ -6,12 +6,13 @@ export default function CourseCard({
   description,
   topics,
   href,
+  image,
 }) {
   return (
     <article className="w-full overflow-hidden rounded-3xl bg-white shadow-xl shadow-black/10 ring-1 ring-navy/10">
       {/* Illustration area */}
       <div className="relative h-56 overflow-hidden bg-gradient-to-br from-green/30 via-green/10 to-navy/10">
-        <Image src="/background.png" alt="" fill className="object-cover" />
+        <Image src={image} alt="" fill className="object-cover" />
         <div
           aria-hidden="true"
           className="absolute bottom-0 left-0 h-10 w-20 rounded-tr-3xl bg-white"

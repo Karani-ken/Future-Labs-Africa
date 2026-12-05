@@ -12,6 +12,7 @@ export default function Home() {
   return (
     <>
       <section
+        id="home"
         className="min-h-screen bg-cover bg-center bg-no-repeat text-white"
         style={{
           backgroundImage:

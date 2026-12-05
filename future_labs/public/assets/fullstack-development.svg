@@ -1,0 +1,88 @@
+<svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Full-Stack Development illustration">
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9a8cff"/>
+      <stop offset="1" stop-color="#5b46d9"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb066"/>
+      <stop offset="1" stop-color="#ff6b35"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8ff0d3"/>
+      <stop offset="1" stop-color="#2fb996"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#3b2aa8" flood-opacity="0.22"/>
+    </filter>
+    <path id="spark" d="M0,-14 Q0,0 14,0 Q0,0 0,14 Q0,0 -14,0 Q0,0 0,-14 Z"/>
+  </defs>
+
+  <!-- ground shadow -->
+  <ellipse cx="240" cy="332" rx="170" ry="14" fill="#5b46d9" opacity="0.16"/>
+
+  <!-- connections -->
+  <g fill="none" stroke="#6a5cf0" stroke-width="3" stroke-dasharray="4 8" stroke-linecap="round">
+    <path d="M262 140 C 282 140, 282 93, 300 93"/>
+    <path d="M262 190 C 282 190, 282 205, 300 205"/>
+    <path d="M365 230 L 370 252"/>
+  </g>
+
+  <!-- browser window -->
+  <rect x="50" y="80" width="214" height="164" rx="28" fill="#ffffff" filter="url(#soft)"/>
+  <circle cx="76" cy="104" r="5" fill="#ff6b35"/>
+  <circle cx="92" cy="104" r="5" fill="#ffc83d"/>
+  <circle cx="108" cy="104" r="5" fill="#2fb996"/>
+  <rect x="68" y="126" width="62" height="100" rx="14" fill="#ece9ff"/>
+  <rect x="78" y="138" width="42" height="8" rx="4" fill="#9a8cff"/>
+  <rect x="78" y="154" width="32" height="8" rx="4" fill="#cfc8ff"/>
+  <rect x="78" y="170" width="38" height="8" rx="4" fill="#cfc8ff"/>
+  <rect x="140" y="126" width="106" height="38" rx="12" fill="url(#purple)"/>
+  <rect x="140" y="174" width="49" height="52" rx="12" fill="url(#orange)"/>
+  <rect x="197" y="174" width="49" height="52" rx="12" fill="url(#mint)"/>
+
+  <!-- code badge -->
+  <g filter="url(#soft)">
+    <circle cx="258" cy="76" r="26" fill="url(#mint)"/>
+  </g>
+  <text x="258" y="84" text-anchor="middle" font-family="Poppins, Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff">&lt;/&gt;</text>
+
+  <!-- server stack -->
+  <g filter="url(#soft)">
+    <rect x="300" y="68" width="134" height="50" rx="18" fill="url(#purple)"/>
+    <rect x="300" y="124" width="134" height="50" rx="18" fill="url(#purple)"/>
+    <rect x="300" y="180" width="134" height="50" rx="18" fill="url(#purple)"/>
+  </g>
+  <g>
+    <circle cx="324" cy="93" r="6" fill="#7ef0d6"/>
+    <circle cx="324" cy="149" r="6" fill="#ffc83d"/>
+    <circle cx="324" cy="205" r="6" fill="#7ef0d6"/>
+    <rect x="342" y="89" width="68" height="8" rx="4" fill="#ffffff" opacity="0.55"/>
+    <rect x="342" y="145" width="52" height="8" rx="4" fill="#ffffff" opacity="0.55"/>
+    <rect x="342" y="201" width="60" height="8" rx="4" fill="#ffffff" opacity="0.55"/>
+  </g>
+
+  <!-- database -->
+  <g filter="url(#soft)">
+    <rect x="332" y="266" width="76" height="40" fill="url(#orange)"/>
+    <ellipse cx="370" cy="306" rx="38" ry="13" fill="#ff6b35"/>
+  </g>
+  <ellipse cx="370" cy="266" rx="38" ry="13" fill="#ffc08a"/>
+  <path d="M332 286 Q370 302 408 286" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.6" stroke-linecap="round"/>
+
+  <!-- terminal -->
+  <g filter="url(#soft)">
+    <rect x="62" y="262" width="156" height="58" rx="18" fill="#1e1b4b"/>
+  </g>
+  <circle cx="80" cy="278" r="3.5" fill="#ff6b35"/>
+  <circle cx="92" cy="278" r="3.5" fill="#ffc83d"/>
+  <circle cx="104" cy="278" r="3.5" fill="#2fb996"/>
+  <text x="80" y="305" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#7ef0d6">&gt;_ npm run dev</text>
+
+  <!-- sparkles -->
+  <use href="#spark" transform="translate(30 60) scale(0.9)" fill="#ffc83d"/>
+  <use href="#spark" transform="translate(452 258) scale(0.7)" fill="#ff6b35"/>
+  <use href="#spark" transform="translate(240 300) scale(0.5)" fill="#9a8cff"/>
+  <circle cx="450" cy="40" r="7" fill="#9a8cff" opacity="0.6"/>
+  <circle cx="26" cy="200" r="6" fill="#2fb996" opacity="0.7"/>
+</svg>

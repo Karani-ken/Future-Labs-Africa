@@ -1,0 +1,107 @@
+<svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="QA and Quality Engineering illustration">
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9a8cff"/>
+      <stop offset="1" stop-color="#5b46d9"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb066"/>
+      <stop offset="1" stop-color="#ff6b35"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8ff0d3"/>
+      <stop offset="1" stop-color="#2fb996"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#3b2aa8" flood-opacity="0.22"/>
+    </filter>
+    <path id="spark" d="M0,-14 Q0,0 14,0 Q0,0 0,14 Q0,0 -14,0 Q0,0 0,-14 Z"/>
+  </defs>
+
+  <!-- ground shadow -->
+  <ellipse cx="240" cy="334" rx="170" ry="12" fill="#5b46d9" opacity="0.16"/>
+
+  <!-- dashed link -->
+  <path d="M312 150 C 324 150, 330 150, 340 150" fill="none" stroke="#6a5cf0" stroke-width="3" stroke-dasharray="4 8" stroke-linecap="round"/>
+
+  <!-- clipboard -->
+  <rect x="110" y="62" width="204" height="248" rx="30" fill="#ffffff" filter="url(#soft)"/>
+  <g filter="url(#soft)">
+    <rect x="172" y="44" width="80" height="36" rx="15" fill="url(#purple)"/>
+  </g>
+  <circle cx="212" cy="62" r="6" fill="#ffffff"/>
+
+  <!-- row 1: pass -->
+  <circle cx="148" cy="114" r="15" fill="url(#mint)"/>
+  <path d="M141 114 l5 5 9 -10" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="176" y="106" width="108" height="10" rx="5" fill="#cfc8ff"/>
+  <rect x="176" y="122" width="68" height="8" rx="4" fill="#ece9ff"/>
+
+  <!-- row 2: pass -->
+  <circle cx="148" cy="166" r="15" fill="url(#mint)"/>
+  <path d="M141 166 l5 5 9 -10" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="176" y="158" width="92" height="10" rx="5" fill="#cfc8ff"/>
+  <rect x="176" y="174" width="76" height="8" rx="4" fill="#ece9ff"/>
+
+  <!-- row 3: fail -->
+  <circle cx="148" cy="218" r="15" fill="url(#orange)"/>
+  <path d="M142 212 l12 12 M154 212 l-12 12" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <rect x="176" y="210" width="100" height="10" rx="5" fill="#ffd9c2"/>
+  <rect x="176" y="226" width="60" height="8" rx="4" fill="#ffece0"/>
+
+  <!-- row 4: pass -->
+  <circle cx="148" cy="270" r="15" fill="url(#mint)"/>
+  <path d="M141 270 l5 5 9 -10" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="176" y="262" width="84" height="10" rx="5" fill="#cfc8ff"/>
+  <rect x="176" y="278" width="64" height="8" rx="4" fill="#ece9ff"/>
+
+  <!-- shield -->
+  <g filter="url(#soft)">
+    <path d="M388 92 L436 110 V152 C436 186 414 206 388 218 C362 206 340 186 340 152 V110 Z" fill="url(#purple)"/>
+  </g>
+  <path d="M368 154 l14 14 l26 -30" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- magnifier with bug -->
+  <g filter="url(#soft)">
+    <circle cx="362" cy="272" r="34" fill="#ffffff" fill-opacity="0.6" stroke="#ff6b35" stroke-width="11"/>
+    <line x1="388" y1="298" x2="416" y2="326" stroke="#ff6b35" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <g>
+    <g stroke="#5b46d9" stroke-width="3" stroke-linecap="round">
+      <line x1="348" y1="266" x2="340" y2="262"/>
+      <line x1="348" y1="274" x2="339" y2="276"/>
+      <line x1="350" y1="282" x2="343" y2="288"/>
+      <line x1="376" y1="266" x2="384" y2="262"/>
+      <line x1="376" y1="274" x2="385" y2="276"/>
+      <line x1="374" y1="282" x2="381" y2="288"/>
+      <line x1="357" y1="250" x2="353" y2="243"/>
+      <line x1="367" y1="250" x2="371" y2="243"/>
+    </g>
+    <ellipse cx="362" cy="276" rx="14" ry="17" fill="#7a68f0"/>
+    <circle cx="362" cy="255" r="8" fill="#5b46d9"/>
+    <line x1="362" y1="262" x2="362" y2="292" stroke="#ffffff" stroke-width="2.5" opacity="0.6"/>
+  </g>
+
+  <!-- pass pill -->
+  <g filter="url(#soft)">
+    <rect x="20" y="84" width="92" height="38" rx="19" fill="url(#mint)"/>
+  </g>
+  <text x="66" y="109" text-anchor="middle" font-family="Poppins, Inter, Arial, sans-serif" font-size="17" font-weight="800" fill="#ffffff">PASS</text>
+
+  <!-- coverage ring -->
+  <g filter="url(#soft)">
+    <circle cx="62" cy="256" r="34" fill="#ffffff"/>
+  </g>
+  <g transform="rotate(-90 62 256)">
+    <circle cx="62" cy="256" r="22" fill="none" stroke="#ece9ff" stroke-width="8"/>
+    <circle cx="62" cy="256" r="22" fill="none" stroke="#2fb996" stroke-width="8" stroke-linecap="round" stroke-dasharray="124 138.2"/>
+  </g>
+  <text x="62" y="261" text-anchor="middle" font-family="Poppins, Inter, Arial, sans-serif" font-size="13" font-weight="800" fill="#5b46d9">90%</text>
+
+  <!-- sparkles -->
+  <use href="#spark" transform="translate(452 70) scale(0.9)" fill="#ffc83d"/>
+  <use href="#spark" transform="translate(40 180) scale(0.6)" fill="#9a8cff"/>
+  <use href="#spark" transform="translate(450 232) scale(0.6)" fill="#ff6b35"/>
+  <circle cx="300" cy="34" r="6" fill="#2fb996" opacity="0.7"/>
+  <circle cx="26" cy="322" r="6" fill="#9a8cff" opacity="0.6"/>
+</svg>

@@ -17,7 +17,7 @@ const partners = [
 
 export default function PartnershipSection() {
   return (
-    <section className="bg-white py-20">
+    <section id="collaborations" className="bg-white py-20">
       <div className="container mx-auto max-w-7xl px-6">
         {/* Heading */}
         <div className="mx-auto max-w-3xl text-center">

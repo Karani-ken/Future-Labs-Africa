@@ -70,7 +70,7 @@ export default function ContactSection() {
                             <div>
                                 <p className="text-sm text-green">E-mail</p>
                                 <a href="mailto:info@example.com" className="text-lg font-medium text-white hover:text-green">
-                                    info@example.com
+                                    info@futurelab-africa.com
                                 </a>
                             </div>
                         </li>
@@ -82,8 +82,8 @@ export default function ContactSection() {
                             </span>
                             <div>
                                 <p className="text-sm text-green">Phone number</p>
-                                <a href="tel:+254700000000" className="text-lg font-medium text-white hover:text-green">
-                                    +254 700 000 000
+                                <a href="tel:+254713182853" className="text-lg font-medium text-white hover:text-green">
+                                    +254 713 182853
                                 </a>
                             </div>
                         </li>

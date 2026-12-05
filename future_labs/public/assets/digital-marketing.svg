@@ -1,0 +1,89 @@
+<svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Digital Marketing illustration">
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9a8cff"/>
+      <stop offset="1" stop-color="#5b46d9"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb066"/>
+      <stop offset="1" stop-color="#ff6b35"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8ff0d3"/>
+      <stop offset="1" stop-color="#2fb996"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#3b2aa8" flood-opacity="0.22"/>
+    </filter>
+    <path id="spark" d="M0,-14 Q0,0 14,0 Q0,0 0,14 Q0,0 -14,0 Q0,0 0,-14 Z"/>
+  </defs>
+
+  <!-- ground shadow -->
+  <ellipse cx="240" cy="334" rx="170" ry="12" fill="#5b46d9" opacity="0.16"/>
+
+  <!-- megaphone -->
+  <g filter="url(#soft)">
+    <!-- handle -->
+    <rect x="148" y="214" width="28" height="60" rx="12" fill="url(#purple)"/>
+    <!-- mouthpiece -->
+    <rect x="94" y="158" width="48" height="72" rx="18" fill="url(#purple)"/>
+    <!-- cone -->
+    <path d="M128 160 L246 98 Q264 180 246 262 L128 220 Z" fill="url(#orange)"/>
+  </g>
+  <path d="M172 142 L172 238" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.35"/>
+  <ellipse cx="250" cy="180" rx="15" ry="82" fill="#ffc08a"/>
+  <ellipse cx="252" cy="180" rx="8" ry="68" fill="#ff8a4d"/>
+
+  <!-- sound waves -->
+  <path d="M288 138 Q314 180 288 222" fill="none" stroke="#7a68f0" stroke-width="8" stroke-linecap="round"/>
+  <path d="M312 114 Q356 180 312 246" fill="none" stroke="#2fb996" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- heart bubble -->
+  <g filter="url(#soft)">
+    <circle cx="196" cy="58" r="28" fill="#ffffff"/>
+  </g>
+  <path d="M0 0 c-10 -8 -18 -14 -18 -22 a9 9 0 0 1 18 -3 a9 9 0 0 1 18 3 c0 8 -8 14 -18 22z" transform="translate(196 74)" fill="#ff6b35"/>
+
+  <!-- growth pill -->
+  <g filter="url(#soft)">
+    <rect x="344" y="62" width="108" height="42" rx="21" fill="url(#mint)"/>
+  </g>
+  <path d="M358 90 l9 -10 l6 5 l10 -12" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="422" y="89" text-anchor="middle" font-family="Poppins, Inter, Arial, sans-serif" font-size="17" font-weight="800" fill="#ffffff">+128%</text>
+
+  <!-- target -->
+  <g filter="url(#soft)">
+    <circle cx="74" cy="110" r="38" fill="#ffffff"/>
+  </g>
+  <circle cx="74" cy="110" r="27" fill="url(#orange)"/>
+  <circle cx="74" cy="110" r="17" fill="#ffffff"/>
+  <circle cx="74" cy="110" r="8" fill="#5b46d9"/>
+  <line x1="108" y1="74" x2="78" y2="106" stroke="#5b46d9" stroke-width="5" stroke-linecap="round"/>
+  <polygon points="108,74 120,76 112,66" fill="#ff6b35"/>
+  <polygon points="108,74 106,62 116,70" fill="#ff6b35"/>
+
+  <!-- email card -->
+  <g filter="url(#soft)">
+    <rect x="38" y="250" width="100" height="62" rx="18" fill="#ffffff"/>
+  </g>
+  <rect x="62" y="268" width="52" height="30" rx="7" fill="none" stroke="#5b46d9" stroke-width="4"/>
+  <path d="M64 272 L88 288 L112 272" fill="none" stroke="#5b46d9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="122" cy="258" r="9" fill="url(#orange)"/>
+
+  <!-- analytics card -->
+  <g filter="url(#soft)">
+    <rect x="340" y="226" width="116" height="84" rx="20" fill="#ffffff"/>
+  </g>
+  <line x1="354" y1="294" x2="442" y2="294" stroke="#e4e0ff" stroke-width="3" stroke-linecap="round"/>
+  <rect x="358" y="274" width="16" height="20" rx="5" fill="#9a8cff"/>
+  <rect x="380" y="264" width="16" height="30" rx="5" fill="#7a68f0"/>
+  <rect x="402" y="252" width="16" height="42" rx="5" fill="url(#mint)"/>
+  <rect x="424" y="240" width="16" height="54" rx="5" fill="url(#orange)"/>
+
+  <!-- sparkles -->
+  <use href="#spark" transform="translate(262 52) scale(0.8)" fill="#ffc83d"/>
+  <use href="#spark" transform="translate(30 190) scale(0.6)" fill="#9a8cff"/>
+  <use href="#spark" transform="translate(462 190) scale(0.7)" fill="#ff6b35"/>
+  <circle cx="190" cy="318" r="6" fill="#2fb996" opacity="0.7"/>
+  <circle cx="300" cy="300" r="6" fill="#9a8cff" opacity="0.6"/>
+</svg>

@@ -1,0 +1,94 @@
+<svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="C# .NET Development illustration">
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9a8cff"/>
+      <stop offset="1" stop-color="#5b46d9"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb066"/>
+      <stop offset="1" stop-color="#ff6b35"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8ff0d3"/>
+      <stop offset="1" stop-color="#2fb996"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#3b2aa8" flood-opacity="0.22"/>
+    </filter>
+    <path id="spark" d="M0,-14 Q0,0 14,0 Q0,0 0,14 Q0,0 -14,0 Q0,0 0,-14 Z"/>
+  </defs>
+
+  <!-- ground shadow -->
+  <ellipse cx="240" cy="326" rx="160" ry="14" fill="#5b46d9" opacity="0.16"/>
+
+  <!-- code editor -->
+  <rect x="96" y="76" width="286" height="190" rx="30" fill="#ffffff" filter="url(#soft)"/>
+  <circle cx="124" cy="102" r="5" fill="#ff6b35"/>
+  <circle cx="140" cy="102" r="5" fill="#ffc83d"/>
+  <circle cx="156" cy="102" r="5" fill="#2fb996"/>
+
+  <!-- code lines -->
+  <g>
+    <rect x="124" y="128" width="50" height="10" rx="5" fill="#9a8cff"/>
+    <rect x="182" y="128" width="74" height="10" rx="5" fill="#ff9a55"/>
+
+    <rect x="146" y="152" width="62" height="10" rx="5" fill="#2fb996"/>
+    <rect x="216" y="152" width="44" height="10" rx="5" fill="#cfc8ff"/>
+
+    <rect x="146" y="176" width="88" height="10" rx="5" fill="#9a8cff"/>
+
+    <rect x="168" y="200" width="70" height="10" rx="5" fill="#ff9a55"/>
+    <rect x="246" y="200" width="36" height="10" rx="5" fill="#cfc8ff"/>
+
+    <rect x="146" y="224" width="54" height="10" rx="5" fill="#2fb996"/>
+
+    <rect x="124" y="244" width="30" height="10" rx="5" fill="#9a8cff"/>
+  </g>
+  <text x="362" y="248" text-anchor="end" font-family="Poppins, Inter, Arial, sans-serif" font-size="58" font-weight="800" fill="#ece9ff">{ }</text>
+
+  <!-- C# badge -->
+  <g filter="url(#soft)">
+    <rect x="330" y="44" width="88" height="88" rx="26" fill="url(#purple)"/>
+  </g>
+  <text x="374" y="102" text-anchor="middle" font-family="Poppins, Inter, Arial, sans-serif" font-size="42" font-weight="800" fill="#ffffff">C#</text>
+
+  <!-- class card -->
+  <g filter="url(#soft)">
+    <rect x="40" y="112" width="84" height="64" rx="16" fill="url(#mint)"/>
+  </g>
+  <rect x="52" y="124" width="46" height="8" rx="4" fill="#ffffff"/>
+  <rect x="52" y="142" width="60" height="6" rx="3" fill="#ffffff" opacity="0.7"/>
+  <rect x="52" y="156" width="40" height="6" rx="3" fill="#ffffff" opacity="0.7"/>
+
+  <!-- .NET pill -->
+  <g filter="url(#soft)">
+    <rect x="52" y="248" width="104" height="42" rx="21" fill="url(#orange)"/>
+  </g>
+  <text x="104" y="276" text-anchor="middle" font-family="Poppins, Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff">.NET</text>
+
+  <!-- gear -->
+  <g filter="url(#soft)">
+    <circle cx="396" cy="272" r="32" fill="#ffffff"/>
+  </g>
+  <circle cx="396" cy="272" r="11" fill="none" stroke="#9a8cff" stroke-width="7"/>
+  <g stroke="#9a8cff" stroke-width="7" stroke-linecap="round">
+    <line x1="396" y1="250" x2="396" y2="254"/>
+    <line x1="396" y1="290" x2="396" y2="294"/>
+    <line x1="374" y1="272" x2="378" y2="272"/>
+    <line x1="414" y1="272" x2="418" y2="272"/>
+    <line x1="380" y1="256" x2="383" y2="259"/>
+    <line x1="409" y1="285" x2="412" y2="288"/>
+    <line x1="412" y1="256" x2="409" y2="259"/>
+    <line x1="383" y1="285" x2="380" y2="288"/>
+  </g>
+
+  <!-- connector -->
+  <path d="M158 270 C 220 306, 300 306, 362 280" fill="none" stroke="#6a5cf0" stroke-width="3" stroke-dasharray="4 8" stroke-linecap="round"/>
+
+  <!-- sparkles -->
+  <use href="#spark" transform="translate(70 62) scale(1)" fill="#ffc83d"/>
+  <use href="#spark" transform="translate(448 190) scale(0.7)" fill="#ff6b35"/>
+  <use href="#spark" transform="translate(250 40) scale(0.5)" fill="#9a8cff"/>
+  <circle cx="24" cy="220" r="6" fill="#2fb996" opacity="0.7"/>
+  <circle cx="452" cy="100" r="7" fill="#9a8cff" opacity="0.6"/>
+</svg>

@@ -1,0 +1,92 @@
+<svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DevOps and Cloud illustration">
+  <defs>
+    <linearGradient id="loop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7a68f0"/>
+      <stop offset="1" stop-color="#ff6b35"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb066"/>
+      <stop offset="1" stop-color="#ff6b35"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8ff0d3"/>
+      <stop offset="1" stop-color="#2fb996"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#3b2aa8" flood-opacity="0.22"/>
+    </filter>
+    <path id="spark" d="M0,-14 Q0,0 14,0 Q0,0 0,14 Q0,0 -14,0 Q0,0 0,-14 Z"/>
+  </defs>
+
+  <!-- ground shadow -->
+  <ellipse cx="240" cy="330" rx="180" ry="12" fill="#5b46d9" opacity="0.16"/>
+
+  <!-- dashed link from pipeline to cloud -->
+  <path d="M134 66 C 156 66, 162 92, 184 100" fill="none" stroke="#6a5cf0" stroke-width="3" stroke-dasharray="4 8" stroke-linecap="round"/>
+
+  <!-- cloud -->
+  <g filter="url(#soft)" fill="#ffffff">
+    <circle cx="205" cy="124" r="40"/>
+    <circle cx="252" cy="102" r="50"/>
+    <circle cx="300" cy="126" r="36"/>
+    <rect x="170" y="124" width="166" height="48" rx="24"/>
+  </g>
+  <path d="M252 158 V114 M232 132 L252 112 L272 132" fill="none" stroke="#5b46d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- infinity loop (DevOps cycle) -->
+  <path d="M240 232 C 210 192, 150 192, 150 232 C 150 272, 210 272, 240 232 C 270 192, 330 192, 330 232 C 330 272, 270 272, 240 232 Z"
+        fill="none" stroke="url(#loop)" stroke-width="16" stroke-linejoin="round"/>
+  <polygon points="186,190 208,202 186,214" fill="#5b46d9"/>
+  <polygon points="294,250 272,262 294,274" fill="#ff6b35"/>
+  <text x="196" y="238" text-anchor="middle" font-family="Poppins, Inter, Arial, sans-serif" font-size="17" font-weight="800" fill="#5b46d9">DEV</text>
+  <text x="286" y="238" text-anchor="middle" font-family="Poppins, Inter, Arial, sans-serif" font-size="17" font-weight="800" fill="#ff6b35">OPS</text>
+
+  <!-- pipeline pill -->
+  <g filter="url(#soft)">
+    <rect x="26" y="46" width="108" height="40" rx="20" fill="#ffffff"/>
+  </g>
+  <line x1="52" y1="66" x2="108" y2="66" stroke="#cfc8ff" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="52" cy="66" r="9" fill="url(#mint)"/>
+  <circle cx="80" cy="66" r="9" fill="url(#mint)"/>
+  <circle cx="108" cy="66" r="9" fill="url(#orange)"/>
+  <path d="M48 66 l3 3 6 -7 M76 66 l3 3 6 -7" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- gear -->
+  <g filter="url(#soft)">
+    <circle cx="418" cy="82" r="30" fill="#ffffff"/>
+  </g>
+  <circle cx="418" cy="82" r="10" fill="none" stroke="#9a8cff" stroke-width="7"/>
+  <g stroke="#9a8cff" stroke-width="7" stroke-linecap="round">
+    <line x1="418" y1="60" x2="418" y2="64"/>
+    <line x1="418" y1="100" x2="418" y2="104"/>
+    <line x1="396" y1="82" x2="400" y2="82"/>
+    <line x1="436" y1="82" x2="440" y2="82"/>
+    <line x1="402" y1="66" x2="405" y2="69"/>
+    <line x1="431" y1="95" x2="434" y2="98"/>
+    <line x1="434" y1="66" x2="431" y2="69"/>
+    <line x1="405" y1="95" x2="402" y2="98"/>
+  </g>
+
+  <!-- container cubes -->
+  <g filter="url(#soft)">
+    <!-- cube A (mint) -->
+    <polygon points="66,264 90.4,278 66,292 41.6,278" fill="#b9f7e6"/>
+    <polygon points="41.6,278 66,292 66,320 41.6,306" fill="#2fb996"/>
+    <polygon points="90.4,278 66,292 66,320 90.4,306" fill="#1f9a7b"/>
+    <!-- cube B (orange) -->
+    <polygon points="116,284 136.9,296 116,308 95.1,296" fill="#ffd0a8"/>
+    <polygon points="95.1,296 116,308 116,332 95.1,320" fill="#ff8a4d"/>
+    <polygon points="136.9,296 116,308 116,332 136.9,320" fill="#e5602a"/>
+    <!-- cube C (purple) -->
+    <polygon points="414,262 438.4,276 414,290 389.6,276" fill="#cfc8ff"/>
+    <polygon points="389.6,276 414,290 414,318 389.6,304" fill="#7a68f0"/>
+    <polygon points="438.4,276 414,290 414,318 438.4,304" fill="#5b46d9"/>
+  </g>
+
+  <!-- sparkles -->
+  <use href="#spark" transform="translate(360 40) scale(0.9)" fill="#ffc83d"/>
+  <use href="#spark" transform="translate(452 200) scale(0.7)" fill="#ff6b35"/>
+  <use href="#spark" transform="translate(30 180) scale(0.6)" fill="#9a8cff"/>
+  <circle cx="460" cy="290" r="6" fill="#2fb996" opacity="0.7"/>
+  <circle cx="160" cy="30" r="6" fill="#9a8cff" opacity="0.6"/>
+</svg>

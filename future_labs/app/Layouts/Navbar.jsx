@@ -1,11 +1,11 @@
 import Logo from "@/public/logo-tag.png";
 
 const navLinks = [
-    { href: "/", label: "Home" },
+    { href: "/#home", label: "Home" },
     { href: "/#programs-heading", label: "Our Programs" },
-    { href: "/collaborations", label: "Collaborations" },
-    { href: "/partners", label: "Partners" },
-    { href: "/services", label: "Team" },
+    { href: "/#collaborations", label: "Collaborations" },
+    { href: "/#partners", label: "Partners" },
+    { href: "/#team", label: "Team" },
 ];
 
 export default function Navbar() {
@@ -25,7 +25,7 @@ export default function Navbar() {
                         </li>
                     ))}
                     <li>
-                        <a href="/contact" className="rounded-lg bg-leaf px-4 py-2 font-semibold text-navy transition-colors hover:bg-green focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green">
+                        <a href="/#contact" className="rounded-lg bg-leaf px-4 py-2 font-semibold text-navy transition-colors hover:bg-green focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green">
                             Contact
                         </a>
                     </li>
@@ -53,7 +53,7 @@ export default function Navbar() {
                             </li>
                         ))}
                         <li>
-                            <a href="/contact" className="mt-1 block rounded-lg bg-leaf px-4 py-3 font-semibold text-navy transition-colors hover:bg-green">
+                            <a href="/#contact" className="mt-1 block rounded-lg bg-leaf px-4 py-3 font-semibold text-navy transition-colors hover:bg-green">
                                 Contact
                             </a>
                         </li>

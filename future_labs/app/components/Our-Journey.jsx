@@ -1,13 +1,18 @@
 import Image from "next/image";
-import AboutImage from "@/public/background.png";
+import MOU from "@/public/assets/MOU-2.jpg";
+import image1 from "@/public/assets/customer-service.jpg";
+import image2 from "@/public/assets/Group-photo.jpg";
+import image3 from "@/public/assets/customer-service-trainer.jpg";
+import handsOn from "@/public/assets/hand-on.jpg";
+import graduation from "@/public/assets/graduation.jpg";
 // Each inner array is one column of the staggered layout.
 // "height" controls the card height, "offset" pushes the column down on desktop.
-const columns = [
+const columns = [   
   {
     offset: "lg:mt-24",
     items: [
       {
-        src: AboutImage.src,
+        src: MOU.src,
         title: "MOU Signing",
         caption: "Formalizing our partnership with a technical training institute.",
         height: "h-80 lg:h-[26rem]",
@@ -18,13 +23,13 @@ const columns = [
     offset: "lg:mt-8",
     items: [
       {
-        src: AboutImage.src,
+        src: image1.src,
         title: "Training Session",
         caption: "Hands-on software development practice in the lab.",
         height: "h-64 lg:h-72",
       },
       {
-        src: AboutImage.src,
+        src: image3.src,
         title: "Mentorship",
         caption: "Industry mentors guiding our learners one on one.",
         height: "h-56 lg:h-64",
@@ -35,14 +40,14 @@ const columns = [
     offset: "lg:mt-0",
     items: [
       {
-        src: AboutImage.src,
-        title: "Community Outreach",
+        src: image2.src,
+        title: "Community Impact",
         caption: "Taking digital skills to the communities we serve.",
         height: "h-72 lg:h-80",
       },
       {
-        src: AboutImage.src,
-        title: "Campus Visit",
+        src: handsOn.src,
+        title: "Hands on training",
         caption: "Meeting students and faculty at partner institutions.",
         height: "h-56 lg:h-64",
       },
@@ -52,8 +57,8 @@ const columns = [
     offset: "lg:mt-16",
     items: [
       {
-        src: "/gallery/graduation.jpg",
-        title: "Graduation Day",
+        src: graduation.src,
+        title: "Graduation & success",
         caption: "Celebrating graduates ready to join the tech workforce.",
         height: "h-80 lg:h-[28rem]",
       },
@@ -115,7 +120,7 @@ export default function GallerySection() {
         </div>
 
         {/* Staggered gallery */}
-        <div className="mt-14 grid grid-cols-2 items-start gap-4 lg:grid-cols-4 lg:gap-5">
+        <div className="mt-14 grid grid-cols-1 items-start gap-4 lg:grid-cols-4 lg:gap-5">
           {columns.map((column, index) => (
             <div
               key={index}

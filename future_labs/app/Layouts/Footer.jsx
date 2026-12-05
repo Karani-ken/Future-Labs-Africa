@@ -53,28 +53,33 @@ export default function Footer() {
                     <h2 className="mb-5 text-sm font-semibold uppercase tracking-widest text-green">Follow Us</h2>
                     <p className="mb-5 text-sm leading-6 text-white/70">Connect with Future Labs Africa on social media.</p>
                     <div className="flex items-center gap-3">
-                        <span role="img" aria-label="Instagram" className="rounded-full border border-leaf/40 bg-slate p-2 text-leaf transition-colors hover:bg-green hover:text-navy">
+                        <a href="https://www.instagram.com/future_labs_africa/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="cursor-pointer rounded-full border border-leaf/40 bg-slate p-2 text-leaf transition-colors hover:bg-green hover:text-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green">
                             <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2">
                                 <rect x="3" y="3" width="18" height="18" rx="5" />
                                 <circle cx="12" cy="12" r="4" />
                                 <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
                             </svg>
-                        </span>
-                        <span role="img" aria-label="Facebook" className="rounded-full border border-leaf/40 bg-slate p-2 text-leaf transition-colors hover:bg-green hover:text-navy">
+                        </a>
+                        <a href="https://web.facebook.com/profile.php?id=61597100876321" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="cursor-pointer rounded-full border border-leaf/40 bg-slate p-2 text-leaf transition-colors hover:bg-green hover:text-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green">
                             <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor">
                                 <path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4Z" />
                             </svg>
-                        </span>
-                        <span role="img" aria-label="LinkedIn" className="rounded-full border border-leaf/40 bg-slate p-2 text-leaf transition-colors hover:bg-green hover:text-navy">
+                        </a>
+                        <a href="https://www.linkedin.com/company/future-labs-africa/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="cursor-pointer rounded-full border border-leaf/40 bg-slate p-2 text-leaf transition-colors hover:bg-green hover:text-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green">
                             <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor">
                                 <path d="M5.2 3.5a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM3.6 9h3.2v11H3.6V9Zm5.2 0h3.1v1.5h.1c.4-.8 1.5-1.8 3.1-1.8 3.3 0 3.9 2.2 3.9 5V20h-3.2v-5.6c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V20H8.8V9Z" />
                             </svg>
-                        </span>
-                        <span role="img" aria-label="X" className="rounded-full border border-leaf/40 bg-slate p-2 text-leaf transition-colors hover:bg-green hover:text-navy">
+                        </a>
+                        <a href="#" aria-label="X profile link placeholder" title="Add X profile URL" className="cursor-pointer rounded-full border border-leaf/40 bg-slate p-2 text-leaf transition-colors hover:bg-green hover:text-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green">
                             <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor">
                                 <path d="M18.9 3H22l-6.8 7.8L23.2 21h-6.3L12 14.8 6.6 21H3.5l7.3-8.4L3 3h6.4l4.4 5.8L18.9 3Zm-1.1 16h1.7L8.4 4.9H6.6L17.8 19Z" />
                             </svg>
-                        </span>
+                        </a>
+                        <a href="https://www.tiktok.com/@future_labs_africa" target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="cursor-pointer rounded-full border border-leaf/40 bg-slate p-2 text-leaf transition-colors hover:bg-green hover:text-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green">
+                            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor">
+                                <path d="M14 3h2c.2 2 1.2 3.5 3.5 4v2.4c-1.6-.1-3-.7-4.1-1.7v6.2a4.5 4.5 0 1 1-4.5-4.5c.4 0 .8 0 1.1.1V12a2 2 0 1 0 1.9 2V3Z" />
+                            </svg>
+                        </a>
                     </div>
                 </div>
             </div>

@@ -30,7 +30,7 @@ function CompanyList({ hidden = false }) {
 
 export default function HiringPartnersSection() {
     return (
-        <section className="bg-gradient-to-b from-[#f7f9ff] to-[#ebf0ff] py-20 sm:py-24">
+        <section id="partners" className="bg-gradient-to-b from-[#f7f9ff] to-[#ebf0ff] py-20 sm:py-24">
             {/* Intro */}
             <div className="mx-auto max-w-4xl px-6 text-center">
                 <p className="mb-5 text-sm font-bold uppercase tracking-[0.35em] text-[#16a30d]">
